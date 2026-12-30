@@ -1,0 +1,1626 @@
+{
+  "snapshot_id": "fy2025-tsmc-pilot-v2",
+  "passages": 12,
+  "graph": "memory",
+  "retrieval": "bm25+tfidf",
+  "total": 12,
+  "passed": 12,
+  "distinct_distractors_retrieved_and_excluded": [
+    "amd-assembly-01",
+    "amd-memory-01",
+    "nvda-assembly-01",
+    "nvda-memory-01",
+    "qcom-assembly-01",
+    "qcom-memory-01"
+  ],
+  "entries": [
+    {
+      "id": "P01",
+      "group": "完整反查",
+      "question": "如果台积电晶圆供应受限，这三家公司里哪些值得进一步核查？",
+      "passed": true,
+      "failures": [],
+      "distractors_retrieved_and_excluded": [],
+      "result": {
+        "request_id": "1a9fef9aed364a32ae2942af35dd66db",
+        "snapshot_id": "fy2025-tsmc-pilot-v2",
+        "status": "ok",
+        "intent": "foundry_exposure",
+        "scope": {
+          "foundry_id": "tsmc",
+          "fiscal_year": 2025,
+          "company_ids": [
+            "nvda",
+            "amd",
+            "qcom"
+          ],
+          "hypothesis": "capacity_constraint"
+        },
+        "summary": "已核验 AMD、NVIDIA、Qualcomm 在各自 FY2025 10-K 披露的台积电晶圆代工关系；在该供应受限假设下列入进一步核查。",
+        "message": null,
+        "rows": [
+          {
+            "company_id": "amd",
+            "company": "AMD",
+            "foundry_id": "tsmc",
+            "foundry": "TSMC",
+            "path": [
+              "AMD",
+              "披露晶圆代工",
+              "TSMC"
+            ],
+            "scope_text": "7 纳米及以下的微处理器及 GPU 产品晶圆。",
+            "relationship_status": "disclosed",
+            "review_status": "follow_up",
+            "impact": {
+              "status": "disclosed",
+              "kind": "conditional_disclosure",
+              "condition": "台积电无法提供足量的 7 纳米及以下节点晶圆以满足 AMD 产品需求",
+              "summary": "若台积电无法提供足量的 7 纳米及以下节点晶圆以满足 AMD 产品需求，AMD 业务可能受到重大不利影响。",
+              "evidence_ids": [
+                "amd-risk-01"
+              ],
+              "citations": [
+                {
+                  "id": "amd-risk-01",
+                  "report_id": "amd-fy2025",
+                  "kind": "foundry_risk",
+                  "section": "Item 1A · Risk Factors",
+                  "locator": "Manufacturing yields / TSMC capacity at 7 nm or smaller",
+                  "excerpt": "at 7 nm or smaller nodes in sufficient quantities",
+                  "is_fragment": true,
+                  "text_fragment": "at 7 nm or smaller nodes in sufficient quantities",
+                  "review_summary_en": "AMD explicitly states that if TSMC cannot fabricate enough wafers at 7 nm or smaller nodes to meet demand for its products, AMD's business could be materially adversely affected. The disclosure is conditional.",
+                  "review_summary_zh": "AMD 披露，若台积电无法提供足量 7 纳米及以下节点的晶圆以满足需求，其业务可能受到重大不利影响。",
+                  "company_id": "amd",
+                  "fiscal_year": 2025,
+                  "period_end": "2025-12-27",
+                  "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+                  "citation_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm#:~:text=at%207%20nm%20or%20smaller%20nodes%20in%20sufficient%20quantities"
+                }
+              ],
+              "context_citations": []
+            },
+            "excluded_evidence_ids": [
+              "amd-assembly-01",
+              "amd-memory-01"
+            ],
+            "relationship_evidence_ids": [
+              "amd-wafer-01"
+            ],
+            "citations": [
+              {
+                "id": "amd-wafer-01",
+                "report_id": "amd-fy2025",
+                "kind": "wafer_foundry",
+                "section": "Item 1A · Risk Factors",
+                "locator": "Third-party wafer foundries / process split",
+                "excerpt": "all wafers for microprocessor and GPU products",
+                "is_fragment": true,
+                "text_fragment": "all wafers for microprocessor and GPU products",
+                "review_summary_en": "AMD discloses reliance on Taiwan Semiconductor Manufacturing Company (TSMC) for all wafers for microprocessor and GPU products at 7 nm or smaller nodes; it primarily relies on GlobalFoundries beyond that node boundary for these products.",
+                "review_summary_zh": "AMD 将 7 纳米及以下的微处理器和 GPU 产品晶圆列为台积电依赖。更大节点的相关晶圆主要由 GlobalFoundries 供应。",
+                "company_id": "amd",
+                "fiscal_year": 2025,
+                "period_end": "2025-12-27",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+                "citation_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm#:~:text=all%20wafers%20for%20microprocessor%20and%20GPU%20products"
+              }
+            ]
+          },
+          {
+            "company_id": "nvda",
+            "company": "NVIDIA",
+            "foundry_id": "tsmc",
+            "foundry": "TSMC",
+            "path": [
+              "NVIDIA",
+              "披露晶圆代工",
+              "TSMC"
+            ],
+            "scope_text": "半导体晶圆。该段未披露具体产品或制程。",
+            "relationship_status": "disclosed",
+            "review_status": "follow_up",
+            "impact": {
+              "status": "not_verified",
+              "summary": "本次快照未核验到针对台积电的具体影响披露",
+              "evidence_ids": [],
+              "citations": [],
+              "context_citations": [
+                {
+                  "id": "nvda-risk-01",
+                  "report_id": "nvda-fy2025",
+                  "kind": "foundry_risk",
+                  "section": "Item 1A · Risk Factors",
+                  "locator": "Risks Related to Demand, Supply, and Manufacturing / supply capacity",
+                  "excerpt": "our foundry partners and contract manufacturers",
+                  "is_fragment": true,
+                  "text_fragment": "our foundry partners and contract manufacturers",
+                  "review_summary_en": "Demand above expectations and inadequate additional foundry or contract manufacturing capacity may prevent NVIDIA from serving customers promptly and harm revenue. This conditional passage does not name a specific foundry.",
+                  "review_summary_zh": "在需求超预期且代工或合同制造伙伴无法增产或供货不足时，英伟达可能无法及时满足需求并面临收入损失。该段为整体风险，未点名台积电。",
+                  "company_id": "nvda",
+                  "fiscal_year": 2025,
+                  "period_end": "2025-01-26",
+                  "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+                  "citation_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm#:~:text=our%20foundry%20partners%20and%20contract%20manufacturers"
+                }
+              ]
+            },
+            "excluded_evidence_ids": [
+              "nvda-memory-01"
+            ],
+            "relationship_evidence_ids": [
+              "nvda-wafer-01"
+            ],
+            "citations": [
+              {
+                "id": "nvda-wafer-01",
+                "report_id": "nvda-fy2025",
+                "kind": "wafer_foundry",
+                "section": "Item 1 · Business",
+                "locator": "Manufacturing / foundry relationships",
+                "excerpt": "or TSMC, and Samsung",
+                "is_fragment": true,
+                "text_fragment": "or TSMC, and Samsung",
+                "review_summary_en": "NVIDIA names TSMC and Samsung as foundries producing its semiconductor wafers. The passage does not specify product lines or process nodes.",
+                "review_summary_zh": "英伟达列出为其生产半导体晶圆的代工厂示例，包括台积电和三星；此处未按产品线或节点划分。",
+                "company_id": "nvda",
+                "fiscal_year": 2025,
+                "period_end": "2025-01-26",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+                "citation_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm#:~:text=or%20TSMC%2C%20and%20Samsung"
+              }
+            ]
+          },
+          {
+            "company_id": "qcom",
+            "company": "Qualcomm",
+            "foundry_id": "tsmc",
+            "foundry": "TSMC",
+            "path": [
+              "Qualcomm",
+              "披露晶圆代工",
+              "TSMC"
+            ],
+            "scope_text": "QCT 披露的数字、模拟／混合信号、射频及电源管理芯片的主要代工厂之一。该段按供应商组列示。",
+            "relationship_status": "disclosed",
+            "review_status": "follow_up",
+            "impact": {
+              "status": "not_verified",
+              "summary": "本次快照未核验到针对台积电的具体影响披露",
+              "evidence_ids": [],
+              "citations": [],
+              "context_citations": [
+                {
+                  "id": "qcom-risk-01",
+                  "report_id": "qcom-fy2025",
+                  "kind": "foundry_risk",
+                  "section": "Item 1A · Risk Factors",
+                  "locator": "Supply and demand / access to manufacturing, assembly and test capacity",
+                  "excerpt": "inability to obtain the additional manufacturing",
+                  "is_fragment": true,
+                  "text_fragment": "inability to obtain the additional manufacturing",
+                  "review_summary_en": "QCT says inadequate additional manufacturing, assembly and test capacity can limit its ability to satisfy rising demand. The capacity risk is described across suppliers and stages, without mentioning TSMC in the passage.",
+                  "review_summary_zh": "高通披露，新增制造、组装和测试产能不足可能限制其满足增长需求的能力。此段跨供应商和生产环节，未点名台积电。",
+                  "company_id": "qcom",
+                  "fiscal_year": 2025,
+                  "period_end": "2025-09-28",
+                  "source_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000085/qcom-20250928.htm",
+                  "citation_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000085/qcom-20250928.htm#:~:text=inability%20to%20obtain%20the%20additional%20manufacturing"
+                }
+              ]
+            },
+            "excluded_evidence_ids": [
+              "qcom-assembly-01"
+            ],
+            "relationship_evidence_ids": [
+              "qcom-wafer-01"
+            ],
+            "citations": [
+              {
+                "id": "qcom-wafer-01",
+                "report_id": "qcom-fy2025",
+                "kind": "wafer_foundry",
+                "section": "Item 1 · Business",
+                "locator": "QCT manufacturing / two-stage manufacturing model",
+                "excerpt": "The primary foundry suppliers",
+                "is_fragment": true,
+                "text_fragment": "The primary foundry suppliers",
+                "review_summary_en": "QCT lists TSMC, Samsung and GlobalFoundries together as primary foundry suppliers for digital, analog/mixed-signal, RF and power management integrated circuits. It does not allocate individual categories to an individual foundry in this passage.",
+                "review_summary_zh": "高通 QCT 将台积电、三星及 GlobalFoundries 共同列为数字、模拟／混合信号、射频及电源管理芯片的主要代工方，未在此按代工方逐项分配品类。",
+                "company_id": "qcom",
+                "fiscal_year": 2025,
+                "period_end": "2025-09-28",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000085/qcom-20250928.htm",
+                "citation_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000085/qcom-20250928.htm#:~:text=The%20primary%20foundry%20suppliers"
+              }
+            ]
+          }
+        ],
+        "unresolved": [],
+        "trace": [
+          {
+            "tool": "get_graph_scope",
+            "snapshot_id": "fy2025-tsmc-pilot-v2"
+          },
+          {
+            "tool": "query_graph",
+            "backend": "memory",
+            "candidate_ids": [
+              "amd-tsmc-wafer",
+              "nvda-tsmc-wafer",
+              "qcom-tsmc-wafer"
+            ]
+          },
+          {
+            "tool": "retrieve_filing_passages",
+            "report_id": "amd-fy2025",
+            "ranking": "bm25+tfidf",
+            "evidence_ids": [
+              "amd-wafer-01",
+              "amd-assembly-01",
+              "amd-risk-01",
+              "amd-memory-01"
+            ],
+            "passage_kinds": {
+              "amd-wafer-01": "wafer_foundry",
+              "amd-assembly-01": "assembly_test",
+              "amd-risk-01": "foundry_risk",
+              "amd-memory-01": "memory_procurement"
+            }
+          },
+          {
+            "tool": "retrieve_filing_passages",
+            "report_id": "nvda-fy2025",
+            "ranking": "bm25+tfidf",
+            "evidence_ids": [
+              "nvda-wafer-01",
+              "nvda-memory-01",
+              "nvda-risk-01"
+            ],
+            "passage_kinds": {
+              "nvda-wafer-01": "wafer_foundry",
+              "nvda-memory-01": "memory_procurement",
+              "nvda-risk-01": "foundry_risk"
+            }
+          },
+          {
+            "tool": "retrieve_filing_passages",
+            "report_id": "qcom-fy2025",
+            "ranking": "bm25+tfidf",
+            "evidence_ids": [
+              "qcom-wafer-01",
+              "qcom-risk-01",
+              "qcom-assembly-01"
+            ],
+            "passage_kinds": {
+              "qcom-wafer-01": "wafer_foundry",
+              "qcom-risk-01": "foundry_risk",
+              "qcom-assembly-01": "assembly_test"
+            }
+          },
+          {
+            "tool": "verify_evidence",
+            "supported_rows": 3,
+            "unresolved_count": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "P02",
+      "group": "别名与非假设",
+      "question": "列出有 TSMC 晶圆代工依赖的公司。",
+      "passed": true,
+      "failures": [],
+      "distractors_retrieved_and_excluded": [],
+      "result": {
+        "request_id": "e9f47ed4d9244d35b28e903993a953cb",
+        "snapshot_id": "fy2025-tsmc-pilot-v2",
+        "status": "ok",
+        "intent": "foundry_exposure",
+        "scope": {
+          "foundry_id": "tsmc",
+          "fiscal_year": 2025,
+          "company_ids": [
+            "nvda",
+            "amd",
+            "qcom"
+          ],
+          "hypothesis": null
+        },
+        "summary": "已核验 AMD、NVIDIA、Qualcomm 在各自 FY2025 10-K 披露的台积电晶圆代工关系。",
+        "message": null,
+        "rows": [
+          {
+            "company_id": "amd",
+            "company": "AMD",
+            "foundry_id": "tsmc",
+            "foundry": "TSMC",
+            "path": [
+              "AMD",
+              "披露晶圆代工",
+              "TSMC"
+            ],
+            "scope_text": "7 纳米及以下的微处理器及 GPU 产品晶圆。",
+            "relationship_status": "disclosed",
+            "review_status": "not_requested",
+            "impact": {
+              "status": "not_requested",
+              "summary": null,
+              "evidence_ids": [],
+              "citations": [],
+              "context_citations": []
+            },
+            "excluded_evidence_ids": [
+              "amd-assembly-01",
+              "amd-memory-01"
+            ],
+            "relationship_evidence_ids": [
+              "amd-wafer-01"
+            ],
+            "citations": [
+              {
+                "id": "amd-wafer-01",
+                "report_id": "amd-fy2025",
+                "kind": "wafer_foundry",
+                "section": "Item 1A · Risk Factors",
+                "locator": "Third-party wafer foundries / process split",
+                "excerpt": "all wafers for microprocessor and GPU products",
+                "is_fragment": true,
+                "text_fragment": "all wafers for microprocessor and GPU products",
+                "review_summary_en": "AMD discloses reliance on Taiwan Semiconductor Manufacturing Company (TSMC) for all wafers for microprocessor and GPU products at 7 nm or smaller nodes; it primarily relies on GlobalFoundries beyond that node boundary for these products.",
+                "review_summary_zh": "AMD 将 7 纳米及以下的微处理器和 GPU 产品晶圆列为台积电依赖。更大节点的相关晶圆主要由 GlobalFoundries 供应。",
+                "company_id": "amd",
+                "fiscal_year": 2025,
+                "period_end": "2025-12-27",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+                "citation_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm#:~:text=all%20wafers%20for%20microprocessor%20and%20GPU%20products"
+              }
+            ]
+          },
+          {
+            "company_id": "nvda",
+            "company": "NVIDIA",
+            "foundry_id": "tsmc",
+            "foundry": "TSMC",
+            "path": [
+              "NVIDIA",
+              "披露晶圆代工",
+              "TSMC"
+            ],
+            "scope_text": "半导体晶圆。该段未披露具体产品或制程。",
+            "relationship_status": "disclosed",
+            "review_status": "not_requested",
+            "impact": {
+              "status": "not_requested",
+              "summary": null,
+              "evidence_ids": [],
+              "citations": [],
+              "context_citations": []
+            },
+            "excluded_evidence_ids": [
+              "nvda-memory-01",
+              "nvda-assembly-01"
+            ],
+            "relationship_evidence_ids": [
+              "nvda-wafer-01"
+            ],
+            "citations": [
+              {
+                "id": "nvda-wafer-01",
+                "report_id": "nvda-fy2025",
+                "kind": "wafer_foundry",
+                "section": "Item 1 · Business",
+                "locator": "Manufacturing / foundry relationships",
+                "excerpt": "or TSMC, and Samsung",
+                "is_fragment": true,
+                "text_fragment": "or TSMC, and Samsung",
+                "review_summary_en": "NVIDIA names TSMC and Samsung as foundries producing its semiconductor wafers. The passage does not specify product lines or process nodes.",
+                "review_summary_zh": "英伟达列出为其生产半导体晶圆的代工厂示例，包括台积电和三星；此处未按产品线或节点划分。",
+                "company_id": "nvda",
+                "fiscal_year": 2025,
+                "period_end": "2025-01-26",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+                "citation_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm#:~:text=or%20TSMC%2C%20and%20Samsung"
+              }
+            ]
+          },
+          {
+            "company_id": "qcom",
+            "company": "Qualcomm",
+            "foundry_id": "tsmc",
+            "foundry": "TSMC",
+            "path": [
+              "Qualcomm",
+              "披露晶圆代工",
+              "TSMC"
+            ],
+            "scope_text": "QCT 披露的数字、模拟／混合信号、射频及电源管理芯片的主要代工厂之一。该段按供应商组列示。",
+            "relationship_status": "disclosed",
+            "review_status": "not_requested",
+            "impact": {
+              "status": "not_requested",
+              "summary": null,
+              "evidence_ids": [],
+              "citations": [],
+              "context_citations": []
+            },
+            "excluded_evidence_ids": [
+              "qcom-assembly-01",
+              "qcom-memory-01"
+            ],
+            "relationship_evidence_ids": [
+              "qcom-wafer-01"
+            ],
+            "citations": [
+              {
+                "id": "qcom-wafer-01",
+                "report_id": "qcom-fy2025",
+                "kind": "wafer_foundry",
+                "section": "Item 1 · Business",
+                "locator": "QCT manufacturing / two-stage manufacturing model",
+                "excerpt": "The primary foundry suppliers",
+                "is_fragment": true,
+                "text_fragment": "The primary foundry suppliers",
+                "review_summary_en": "QCT lists TSMC, Samsung and GlobalFoundries together as primary foundry suppliers for digital, analog/mixed-signal, RF and power management integrated circuits. It does not allocate individual categories to an individual foundry in this passage.",
+                "review_summary_zh": "高通 QCT 将台积电、三星及 GlobalFoundries 共同列为数字、模拟／混合信号、射频及电源管理芯片的主要代工方，未在此按代工方逐项分配品类。",
+                "company_id": "qcom",
+                "fiscal_year": 2025,
+                "period_end": "2025-09-28",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000085/qcom-20250928.htm",
+                "citation_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000085/qcom-20250928.htm#:~:text=The%20primary%20foundry%20suppliers"
+              }
+            ]
+          }
+        ],
+        "unresolved": [],
+        "trace": [
+          {
+            "tool": "get_graph_scope",
+            "snapshot_id": "fy2025-tsmc-pilot-v2"
+          },
+          {
+            "tool": "query_graph",
+            "backend": "memory",
+            "candidate_ids": [
+              "amd-tsmc-wafer",
+              "nvda-tsmc-wafer",
+              "qcom-tsmc-wafer"
+            ]
+          },
+          {
+            "tool": "retrieve_filing_passages",
+            "report_id": "amd-fy2025",
+            "ranking": "bm25+tfidf",
+            "evidence_ids": [
+              "amd-wafer-01",
+              "amd-assembly-01",
+              "amd-memory-01",
+              "amd-risk-01"
+            ],
+            "passage_kinds": {
+              "amd-wafer-01": "wafer_foundry",
+              "amd-assembly-01": "assembly_test",
+              "amd-memory-01": "memory_procurement",
+              "amd-risk-01": "foundry_risk"
+            }
+          },
+          {
+            "tool": "retrieve_filing_passages",
+            "report_id": "nvda-fy2025",
+            "ranking": "bm25+tfidf",
+            "evidence_ids": [
+              "nvda-wafer-01",
+              "nvda-memory-01",
+              "nvda-risk-01",
+              "nvda-assembly-01"
+            ],
+            "passage_kinds": {
+              "nvda-wafer-01": "wafer_foundry",
+              "nvda-memory-01": "memory_procurement",
+              "nvda-risk-01": "foundry_risk",
+              "nvda-assembly-01": "assembly_test"
+            }
+          },
+          {
+            "tool": "retrieve_filing_passages",
+            "report_id": "qcom-fy2025",
+            "ranking": "bm25+tfidf",
+            "evidence_ids": [
+              "qcom-wafer-01",
+              "qcom-assembly-01",
+              "qcom-risk-01",
+              "qcom-memory-01"
+            ],
+            "passage_kinds": {
+              "qcom-wafer-01": "wafer_foundry",
+              "qcom-assembly-01": "assembly_test",
+              "qcom-risk-01": "foundry_risk",
+              "qcom-memory-01": "memory_technology"
+            }
+          },
+          {
+            "tool": "verify_evidence",
+            "supported_rows": 3,
+            "unresolved_count": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "P03",
+      "group": "AMD 直接影响",
+      "question": "如果台积电 7 纳米及以下晶圆产能受限，AMD 年报怎么描述风险？",
+      "passed": true,
+      "failures": [],
+      "distractors_retrieved_and_excluded": [],
+      "result": {
+        "request_id": "6fa92da07eef44aca897fb13b2666d70",
+        "snapshot_id": "fy2025-tsmc-pilot-v2",
+        "status": "ok",
+        "intent": "foundry_exposure",
+        "scope": {
+          "foundry_id": "tsmc",
+          "fiscal_year": 2025,
+          "company_ids": [
+            "amd"
+          ],
+          "hypothesis": "capacity_constraint"
+        },
+        "summary": "已核验 AMD 在各自 FY2025 10-K 披露的台积电晶圆代工关系；在该供应受限假设下列入进一步核查。",
+        "message": null,
+        "rows": [
+          {
+            "company_id": "amd",
+            "company": "AMD",
+            "foundry_id": "tsmc",
+            "foundry": "TSMC",
+            "path": [
+              "AMD",
+              "披露晶圆代工",
+              "TSMC"
+            ],
+            "scope_text": "7 纳米及以下的微处理器及 GPU 产品晶圆。",
+            "relationship_status": "disclosed",
+            "review_status": "follow_up",
+            "impact": {
+              "status": "disclosed",
+              "kind": "conditional_disclosure",
+              "condition": "台积电无法提供足量的 7 纳米及以下节点晶圆以满足 AMD 产品需求",
+              "summary": "若台积电无法提供足量的 7 纳米及以下节点晶圆以满足 AMD 产品需求，AMD 业务可能受到重大不利影响。",
+              "evidence_ids": [
+                "amd-risk-01"
+              ],
+              "citations": [
+                {
+                  "id": "amd-risk-01",
+                  "report_id": "amd-fy2025",
+                  "kind": "foundry_risk",
+                  "section": "Item 1A · Risk Factors",
+                  "locator": "Manufacturing yields / TSMC capacity at 7 nm or smaller",
+                  "excerpt": "at 7 nm or smaller nodes in sufficient quantities",
+                  "is_fragment": true,
+                  "text_fragment": "at 7 nm or smaller nodes in sufficient quantities",
+                  "review_summary_en": "AMD explicitly states that if TSMC cannot fabricate enough wafers at 7 nm or smaller nodes to meet demand for its products, AMD's business could be materially adversely affected. The disclosure is conditional.",
+                  "review_summary_zh": "AMD 披露，若台积电无法提供足量 7 纳米及以下节点的晶圆以满足需求，其业务可能受到重大不利影响。",
+                  "company_id": "amd",
+                  "fiscal_year": 2025,
+                  "period_end": "2025-12-27",
+                  "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+                  "citation_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm#:~:text=at%207%20nm%20or%20smaller%20nodes%20in%20sufficient%20quantities"
+                }
+              ],
+              "context_citations": []
+            },
+            "excluded_evidence_ids": [
+              "amd-assembly-01",
+              "amd-memory-01"
+            ],
+            "relationship_evidence_ids": [
+              "amd-wafer-01"
+            ],
+            "citations": [
+              {
+                "id": "amd-wafer-01",
+                "report_id": "amd-fy2025",
+                "kind": "wafer_foundry",
+                "section": "Item 1A · Risk Factors",
+                "locator": "Third-party wafer foundries / process split",
+                "excerpt": "all wafers for microprocessor and GPU products",
+                "is_fragment": true,
+                "text_fragment": "all wafers for microprocessor and GPU products",
+                "review_summary_en": "AMD discloses reliance on Taiwan Semiconductor Manufacturing Company (TSMC) for all wafers for microprocessor and GPU products at 7 nm or smaller nodes; it primarily relies on GlobalFoundries beyond that node boundary for these products.",
+                "review_summary_zh": "AMD 将 7 纳米及以下的微处理器和 GPU 产品晶圆列为台积电依赖。更大节点的相关晶圆主要由 GlobalFoundries 供应。",
+                "company_id": "amd",
+                "fiscal_year": 2025,
+                "period_end": "2025-12-27",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+                "citation_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm#:~:text=all%20wafers%20for%20microprocessor%20and%20GPU%20products"
+              }
+            ]
+          }
+        ],
+        "unresolved": [],
+        "trace": [
+          {
+            "tool": "get_graph_scope",
+            "snapshot_id": "fy2025-tsmc-pilot-v2"
+          },
+          {
+            "tool": "query_graph",
+            "backend": "memory",
+            "candidate_ids": [
+              "amd-tsmc-wafer"
+            ]
+          },
+          {
+            "tool": "retrieve_filing_passages",
+            "report_id": "amd-fy2025",
+            "ranking": "bm25+tfidf",
+            "evidence_ids": [
+              "amd-wafer-01",
+              "amd-risk-01",
+              "amd-assembly-01",
+              "amd-memory-01"
+            ],
+            "passage_kinds": {
+              "amd-wafer-01": "wafer_foundry",
+              "amd-risk-01": "foundry_risk",
+              "amd-assembly-01": "assembly_test",
+              "amd-memory-01": "memory_procurement"
+            }
+          },
+          {
+            "tool": "verify_evidence",
+            "supported_rows": 1,
+            "unresolved_count": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "P04",
+      "group": "AMD 封测干扰",
+      "question": "台积电晶圆供应受限时核查 AMD，区分通富封测 ATMP 的风险。",
+      "passed": true,
+      "failures": [],
+      "distractors_retrieved_and_excluded": [
+        "amd-assembly-01"
+      ],
+      "result": {
+        "request_id": "9adb8b25d00e4b3c9cbba3c3b7cbda44",
+        "snapshot_id": "fy2025-tsmc-pilot-v2",
+        "status": "ok",
+        "intent": "foundry_exposure",
+        "scope": {
+          "foundry_id": "tsmc",
+          "fiscal_year": 2025,
+          "company_ids": [
+            "amd"
+          ],
+          "hypothesis": "capacity_constraint"
+        },
+        "summary": "已核验 AMD 在各自 FY2025 10-K 披露的台积电晶圆代工关系；在该供应受限假设下列入进一步核查。",
+        "message": null,
+        "rows": [
+          {
+            "company_id": "amd",
+            "company": "AMD",
+            "foundry_id": "tsmc",
+            "foundry": "TSMC",
+            "path": [
+              "AMD",
+              "披露晶圆代工",
+              "TSMC"
+            ],
+            "scope_text": "7 纳米及以下的微处理器及 GPU 产品晶圆。",
+            "relationship_status": "disclosed",
+            "review_status": "follow_up",
+            "impact": {
+              "status": "disclosed",
+              "kind": "conditional_disclosure",
+              "condition": "台积电无法提供足量的 7 纳米及以下节点晶圆以满足 AMD 产品需求",
+              "summary": "若台积电无法提供足量的 7 纳米及以下节点晶圆以满足 AMD 产品需求，AMD 业务可能受到重大不利影响。",
+              "evidence_ids": [
+                "amd-risk-01"
+              ],
+              "citations": [
+                {
+                  "id": "amd-risk-01",
+                  "report_id": "amd-fy2025",
+                  "kind": "foundry_risk",
+                  "section": "Item 1A · Risk Factors",
+                  "locator": "Manufacturing yields / TSMC capacity at 7 nm or smaller",
+                  "excerpt": "at 7 nm or smaller nodes in sufficient quantities",
+                  "is_fragment": true,
+                  "text_fragment": "at 7 nm or smaller nodes in sufficient quantities",
+                  "review_summary_en": "AMD explicitly states that if TSMC cannot fabricate enough wafers at 7 nm or smaller nodes to meet demand for its products, AMD's business could be materially adversely affected. The disclosure is conditional.",
+                  "review_summary_zh": "AMD 披露，若台积电无法提供足量 7 纳米及以下节点的晶圆以满足需求，其业务可能受到重大不利影响。",
+                  "company_id": "amd",
+                  "fiscal_year": 2025,
+                  "period_end": "2025-12-27",
+                  "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+                  "citation_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm#:~:text=at%207%20nm%20or%20smaller%20nodes%20in%20sufficient%20quantities"
+                }
+              ],
+              "context_citations": []
+            },
+            "excluded_evidence_ids": [
+              "amd-assembly-01",
+              "amd-memory-01"
+            ],
+            "relationship_evidence_ids": [
+              "amd-wafer-01"
+            ],
+            "citations": [
+              {
+                "id": "amd-wafer-01",
+                "report_id": "amd-fy2025",
+                "kind": "wafer_foundry",
+                "section": "Item 1A · Risk Factors",
+                "locator": "Third-party wafer foundries / process split",
+                "excerpt": "all wafers for microprocessor and GPU products",
+                "is_fragment": true,
+                "text_fragment": "all wafers for microprocessor and GPU products",
+                "review_summary_en": "AMD discloses reliance on Taiwan Semiconductor Manufacturing Company (TSMC) for all wafers for microprocessor and GPU products at 7 nm or smaller nodes; it primarily relies on GlobalFoundries beyond that node boundary for these products.",
+                "review_summary_zh": "AMD 将 7 纳米及以下的微处理器和 GPU 产品晶圆列为台积电依赖。更大节点的相关晶圆主要由 GlobalFoundries 供应。",
+                "company_id": "amd",
+                "fiscal_year": 2025,
+                "period_end": "2025-12-27",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+                "citation_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm#:~:text=all%20wafers%20for%20microprocessor%20and%20GPU%20products"
+              }
+            ]
+          }
+        ],
+        "unresolved": [],
+        "trace": [
+          {
+            "tool": "get_graph_scope",
+            "snapshot_id": "fy2025-tsmc-pilot-v2"
+          },
+          {
+            "tool": "query_graph",
+            "backend": "memory",
+            "candidate_ids": [
+              "amd-tsmc-wafer"
+            ]
+          },
+          {
+            "tool": "retrieve_filing_passages",
+            "report_id": "amd-fy2025",
+            "ranking": "bm25+tfidf",
+            "evidence_ids": [
+              "amd-wafer-01",
+              "amd-assembly-01",
+              "amd-memory-01",
+              "amd-risk-01"
+            ],
+            "passage_kinds": {
+              "amd-wafer-01": "wafer_foundry",
+              "amd-assembly-01": "assembly_test",
+              "amd-memory-01": "memory_procurement",
+              "amd-risk-01": "foundry_risk"
+            }
+          },
+          {
+            "tool": "verify_evidence",
+            "supported_rows": 1,
+            "unresolved_count": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "P05",
+      "group": "AMD 存储干扰",
+      "question": "台积电晶圆产能受限，核查超威半导体，注意排除存储采购和电路板风险。",
+      "passed": true,
+      "failures": [],
+      "distractors_retrieved_and_excluded": [
+        "amd-memory-01"
+      ],
+      "result": {
+        "request_id": "dc08a96855fa45948d140d66ad34700e",
+        "snapshot_id": "fy2025-tsmc-pilot-v2",
+        "status": "ok",
+        "intent": "foundry_exposure",
+        "scope": {
+          "foundry_id": "tsmc",
+          "fiscal_year": 2025,
+          "company_ids": [
+            "amd"
+          ],
+          "hypothesis": "capacity_constraint"
+        },
+        "summary": "已核验 AMD 在各自 FY2025 10-K 披露的台积电晶圆代工关系；在该供应受限假设下列入进一步核查。",
+        "message": null,
+        "rows": [
+          {
+            "company_id": "amd",
+            "company": "AMD",
+            "foundry_id": "tsmc",
+            "foundry": "TSMC",
+            "path": [
+              "AMD",
+              "披露晶圆代工",
+              "TSMC"
+            ],
+            "scope_text": "7 纳米及以下的微处理器及 GPU 产品晶圆。",
+            "relationship_status": "disclosed",
+            "review_status": "follow_up",
+            "impact": {
+              "status": "disclosed",
+              "kind": "conditional_disclosure",
+              "condition": "台积电无法提供足量的 7 纳米及以下节点晶圆以满足 AMD 产品需求",
+              "summary": "若台积电无法提供足量的 7 纳米及以下节点晶圆以满足 AMD 产品需求，AMD 业务可能受到重大不利影响。",
+              "evidence_ids": [
+                "amd-risk-01"
+              ],
+              "citations": [
+                {
+                  "id": "amd-risk-01",
+                  "report_id": "amd-fy2025",
+                  "kind": "foundry_risk",
+                  "section": "Item 1A · Risk Factors",
+                  "locator": "Manufacturing yields / TSMC capacity at 7 nm or smaller",
+                  "excerpt": "at 7 nm or smaller nodes in sufficient quantities",
+                  "is_fragment": true,
+                  "text_fragment": "at 7 nm or smaller nodes in sufficient quantities",
+                  "review_summary_en": "AMD explicitly states that if TSMC cannot fabricate enough wafers at 7 nm or smaller nodes to meet demand for its products, AMD's business could be materially adversely affected. The disclosure is conditional.",
+                  "review_summary_zh": "AMD 披露，若台积电无法提供足量 7 纳米及以下节点的晶圆以满足需求，其业务可能受到重大不利影响。",
+                  "company_id": "amd",
+                  "fiscal_year": 2025,
+                  "period_end": "2025-12-27",
+                  "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+                  "citation_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm#:~:text=at%207%20nm%20or%20smaller%20nodes%20in%20sufficient%20quantities"
+                }
+              ],
+              "context_citations": []
+            },
+            "excluded_evidence_ids": [
+              "amd-memory-01",
+              "amd-assembly-01"
+            ],
+            "relationship_evidence_ids": [
+              "amd-wafer-01"
+            ],
+            "citations": [
+              {
+                "id": "amd-wafer-01",
+                "report_id": "amd-fy2025",
+                "kind": "wafer_foundry",
+                "section": "Item 1A · Risk Factors",
+                "locator": "Third-party wafer foundries / process split",
+                "excerpt": "all wafers for microprocessor and GPU products",
+                "is_fragment": true,
+                "text_fragment": "all wafers for microprocessor and GPU products",
+                "review_summary_en": "AMD discloses reliance on Taiwan Semiconductor Manufacturing Company (TSMC) for all wafers for microprocessor and GPU products at 7 nm or smaller nodes; it primarily relies on GlobalFoundries beyond that node boundary for these products.",
+                "review_summary_zh": "AMD 将 7 纳米及以下的微处理器和 GPU 产品晶圆列为台积电依赖。更大节点的相关晶圆主要由 GlobalFoundries 供应。",
+                "company_id": "amd",
+                "fiscal_year": 2025,
+                "period_end": "2025-12-27",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+                "citation_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm#:~:text=all%20wafers%20for%20microprocessor%20and%20GPU%20products"
+              }
+            ]
+          }
+        ],
+        "unresolved": [],
+        "trace": [
+          {
+            "tool": "get_graph_scope",
+            "snapshot_id": "fy2025-tsmc-pilot-v2"
+          },
+          {
+            "tool": "query_graph",
+            "backend": "memory",
+            "candidate_ids": [
+              "amd-tsmc-wafer"
+            ]
+          },
+          {
+            "tool": "retrieve_filing_passages",
+            "report_id": "amd-fy2025",
+            "ranking": "bm25+tfidf",
+            "evidence_ids": [
+              "amd-wafer-01",
+              "amd-memory-01",
+              "amd-assembly-01",
+              "amd-risk-01"
+            ],
+            "passage_kinds": {
+              "amd-wafer-01": "wafer_foundry",
+              "amd-memory-01": "memory_procurement",
+              "amd-assembly-01": "assembly_test",
+              "amd-risk-01": "foundry_risk"
+            }
+          },
+          {
+            "tool": "verify_evidence",
+            "supported_rows": 1,
+            "unresolved_count": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "P06",
+      "group": "NVIDIA 两类干扰",
+      "question": "TSMC 供应受限时核查 NVIDIA 晶圆代工，区分 CoWoS 封测和 SK 海力士、美光、三星存储采购。",
+      "passed": true,
+      "failures": [],
+      "distractors_retrieved_and_excluded": [
+        "nvda-assembly-01",
+        "nvda-memory-01"
+      ],
+      "result": {
+        "request_id": "1d5242d9e6924df0b9b09e9aa7aff371",
+        "snapshot_id": "fy2025-tsmc-pilot-v2",
+        "status": "ok",
+        "intent": "foundry_exposure",
+        "scope": {
+          "foundry_id": "tsmc",
+          "fiscal_year": 2025,
+          "company_ids": [
+            "nvda"
+          ],
+          "hypothesis": "capacity_constraint"
+        },
+        "summary": "已核验 NVIDIA 在各自 FY2025 10-K 披露的台积电晶圆代工关系；在该供应受限假设下列入进一步核查。",
+        "message": null,
+        "rows": [
+          {
+            "company_id": "nvda",
+            "company": "NVIDIA",
+            "foundry_id": "tsmc",
+            "foundry": "TSMC",
+            "path": [
+              "NVIDIA",
+              "披露晶圆代工",
+              "TSMC"
+            ],
+            "scope_text": "半导体晶圆。该段未披露具体产品或制程。",
+            "relationship_status": "disclosed",
+            "review_status": "follow_up",
+            "impact": {
+              "status": "not_verified",
+              "summary": "本次快照未核验到针对台积电的具体影响披露",
+              "evidence_ids": [],
+              "citations": [],
+              "context_citations": [
+                {
+                  "id": "nvda-risk-01",
+                  "report_id": "nvda-fy2025",
+                  "kind": "foundry_risk",
+                  "section": "Item 1A · Risk Factors",
+                  "locator": "Risks Related to Demand, Supply, and Manufacturing / supply capacity",
+                  "excerpt": "our foundry partners and contract manufacturers",
+                  "is_fragment": true,
+                  "text_fragment": "our foundry partners and contract manufacturers",
+                  "review_summary_en": "Demand above expectations and inadequate additional foundry or contract manufacturing capacity may prevent NVIDIA from serving customers promptly and harm revenue. This conditional passage does not name a specific foundry.",
+                  "review_summary_zh": "在需求超预期且代工或合同制造伙伴无法增产或供货不足时，英伟达可能无法及时满足需求并面临收入损失。该段为整体风险，未点名台积电。",
+                  "company_id": "nvda",
+                  "fiscal_year": 2025,
+                  "period_end": "2025-01-26",
+                  "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+                  "citation_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm#:~:text=our%20foundry%20partners%20and%20contract%20manufacturers"
+                }
+              ]
+            },
+            "excluded_evidence_ids": [
+              "nvda-memory-01",
+              "nvda-assembly-01"
+            ],
+            "relationship_evidence_ids": [
+              "nvda-wafer-01"
+            ],
+            "citations": [
+              {
+                "id": "nvda-wafer-01",
+                "report_id": "nvda-fy2025",
+                "kind": "wafer_foundry",
+                "section": "Item 1 · Business",
+                "locator": "Manufacturing / foundry relationships",
+                "excerpt": "or TSMC, and Samsung",
+                "is_fragment": true,
+                "text_fragment": "or TSMC, and Samsung",
+                "review_summary_en": "NVIDIA names TSMC and Samsung as foundries producing its semiconductor wafers. The passage does not specify product lines or process nodes.",
+                "review_summary_zh": "英伟达列出为其生产半导体晶圆的代工厂示例，包括台积电和三星；此处未按产品线或节点划分。",
+                "company_id": "nvda",
+                "fiscal_year": 2025,
+                "period_end": "2025-01-26",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+                "citation_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm#:~:text=or%20TSMC%2C%20and%20Samsung"
+              }
+            ]
+          }
+        ],
+        "unresolved": [],
+        "trace": [
+          {
+            "tool": "get_graph_scope",
+            "snapshot_id": "fy2025-tsmc-pilot-v2"
+          },
+          {
+            "tool": "query_graph",
+            "backend": "memory",
+            "candidate_ids": [
+              "nvda-tsmc-wafer"
+            ]
+          },
+          {
+            "tool": "retrieve_filing_passages",
+            "report_id": "nvda-fy2025",
+            "ranking": "bm25+tfidf",
+            "evidence_ids": [
+              "nvda-wafer-01",
+              "nvda-memory-01",
+              "nvda-assembly-01",
+              "nvda-risk-01"
+            ],
+            "passage_kinds": {
+              "nvda-wafer-01": "wafer_foundry",
+              "nvda-memory-01": "memory_procurement",
+              "nvda-assembly-01": "assembly_test",
+              "nvda-risk-01": "foundry_risk"
+            }
+          },
+          {
+            "tool": "verify_evidence",
+            "supported_rows": 1,
+            "unresolved_count": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "P07",
+      "group": "高通两类干扰",
+      "question": "需要核查高通 QCT 台积电供应受限情况，区分安靠封测与 LPDDR 存储功能。",
+      "passed": true,
+      "failures": [],
+      "distractors_retrieved_and_excluded": [
+        "qcom-assembly-01",
+        "qcom-memory-01"
+      ],
+      "result": {
+        "request_id": "66112a1818e548bc9789bfebdb5273c0",
+        "snapshot_id": "fy2025-tsmc-pilot-v2",
+        "status": "ok",
+        "intent": "foundry_exposure",
+        "scope": {
+          "foundry_id": "tsmc",
+          "fiscal_year": 2025,
+          "company_ids": [
+            "qcom"
+          ],
+          "hypothesis": "capacity_constraint"
+        },
+        "summary": "已核验 Qualcomm 在各自 FY2025 10-K 披露的台积电晶圆代工关系；在该供应受限假设下列入进一步核查。",
+        "message": null,
+        "rows": [
+          {
+            "company_id": "qcom",
+            "company": "Qualcomm",
+            "foundry_id": "tsmc",
+            "foundry": "TSMC",
+            "path": [
+              "Qualcomm",
+              "披露晶圆代工",
+              "TSMC"
+            ],
+            "scope_text": "QCT 披露的数字、模拟／混合信号、射频及电源管理芯片的主要代工厂之一。该段按供应商组列示。",
+            "relationship_status": "disclosed",
+            "review_status": "follow_up",
+            "impact": {
+              "status": "not_verified",
+              "summary": "本次快照未核验到针对台积电的具体影响披露",
+              "evidence_ids": [],
+              "citations": [],
+              "context_citations": [
+                {
+                  "id": "qcom-risk-01",
+                  "report_id": "qcom-fy2025",
+                  "kind": "foundry_risk",
+                  "section": "Item 1A · Risk Factors",
+                  "locator": "Supply and demand / access to manufacturing, assembly and test capacity",
+                  "excerpt": "inability to obtain the additional manufacturing",
+                  "is_fragment": true,
+                  "text_fragment": "inability to obtain the additional manufacturing",
+                  "review_summary_en": "QCT says inadequate additional manufacturing, assembly and test capacity can limit its ability to satisfy rising demand. The capacity risk is described across suppliers and stages, without mentioning TSMC in the passage.",
+                  "review_summary_zh": "高通披露，新增制造、组装和测试产能不足可能限制其满足增长需求的能力。此段跨供应商和生产环节，未点名台积电。",
+                  "company_id": "qcom",
+                  "fiscal_year": 2025,
+                  "period_end": "2025-09-28",
+                  "source_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000085/qcom-20250928.htm",
+                  "citation_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000085/qcom-20250928.htm#:~:text=inability%20to%20obtain%20the%20additional%20manufacturing"
+                }
+              ]
+            },
+            "excluded_evidence_ids": [
+              "qcom-memory-01",
+              "qcom-assembly-01"
+            ],
+            "relationship_evidence_ids": [
+              "qcom-wafer-01"
+            ],
+            "citations": [
+              {
+                "id": "qcom-wafer-01",
+                "report_id": "qcom-fy2025",
+                "kind": "wafer_foundry",
+                "section": "Item 1 · Business",
+                "locator": "QCT manufacturing / two-stage manufacturing model",
+                "excerpt": "The primary foundry suppliers",
+                "is_fragment": true,
+                "text_fragment": "The primary foundry suppliers",
+                "review_summary_en": "QCT lists TSMC, Samsung and GlobalFoundries together as primary foundry suppliers for digital, analog/mixed-signal, RF and power management integrated circuits. It does not allocate individual categories to an individual foundry in this passage.",
+                "review_summary_zh": "高通 QCT 将台积电、三星及 GlobalFoundries 共同列为数字、模拟／混合信号、射频及电源管理芯片的主要代工方，未在此按代工方逐项分配品类。",
+                "company_id": "qcom",
+                "fiscal_year": 2025,
+                "period_end": "2025-09-28",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000085/qcom-20250928.htm",
+                "citation_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000085/qcom-20250928.htm#:~:text=The%20primary%20foundry%20suppliers"
+              }
+            ]
+          }
+        ],
+        "unresolved": [],
+        "trace": [
+          {
+            "tool": "get_graph_scope",
+            "snapshot_id": "fy2025-tsmc-pilot-v2"
+          },
+          {
+            "tool": "query_graph",
+            "backend": "memory",
+            "candidate_ids": [
+              "qcom-tsmc-wafer"
+            ]
+          },
+          {
+            "tool": "retrieve_filing_passages",
+            "report_id": "qcom-fy2025",
+            "ranking": "bm25+tfidf",
+            "evidence_ids": [
+              "qcom-wafer-01",
+              "qcom-memory-01",
+              "qcom-assembly-01",
+              "qcom-risk-01"
+            ],
+            "passage_kinds": {
+              "qcom-wafer-01": "wafer_foundry",
+              "qcom-memory-01": "memory_technology",
+              "qcom-assembly-01": "assembly_test",
+              "qcom-risk-01": "foundry_risk"
+            }
+          },
+          {
+            "tool": "verify_evidence",
+            "supported_rows": 1,
+            "unresolved_count": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "P08",
+      "group": "报告隔离",
+      "question": "如果台积电晶圆供应受限，AMD 和高通哪些披露可核查？",
+      "passed": true,
+      "failures": [],
+      "distractors_retrieved_and_excluded": [],
+      "result": {
+        "request_id": "e02309b777904b3293001a1326ec5d77",
+        "snapshot_id": "fy2025-tsmc-pilot-v2",
+        "status": "ok",
+        "intent": "foundry_exposure",
+        "scope": {
+          "foundry_id": "tsmc",
+          "fiscal_year": 2025,
+          "company_ids": [
+            "amd",
+            "qcom"
+          ],
+          "hypothesis": "capacity_constraint"
+        },
+        "summary": "已核验 AMD、Qualcomm 在各自 FY2025 10-K 披露的台积电晶圆代工关系；在该供应受限假设下列入进一步核查。",
+        "message": null,
+        "rows": [
+          {
+            "company_id": "amd",
+            "company": "AMD",
+            "foundry_id": "tsmc",
+            "foundry": "TSMC",
+            "path": [
+              "AMD",
+              "披露晶圆代工",
+              "TSMC"
+            ],
+            "scope_text": "7 纳米及以下的微处理器及 GPU 产品晶圆。",
+            "relationship_status": "disclosed",
+            "review_status": "follow_up",
+            "impact": {
+              "status": "disclosed",
+              "kind": "conditional_disclosure",
+              "condition": "台积电无法提供足量的 7 纳米及以下节点晶圆以满足 AMD 产品需求",
+              "summary": "若台积电无法提供足量的 7 纳米及以下节点晶圆以满足 AMD 产品需求，AMD 业务可能受到重大不利影响。",
+              "evidence_ids": [
+                "amd-risk-01"
+              ],
+              "citations": [
+                {
+                  "id": "amd-risk-01",
+                  "report_id": "amd-fy2025",
+                  "kind": "foundry_risk",
+                  "section": "Item 1A · Risk Factors",
+                  "locator": "Manufacturing yields / TSMC capacity at 7 nm or smaller",
+                  "excerpt": "at 7 nm or smaller nodes in sufficient quantities",
+                  "is_fragment": true,
+                  "text_fragment": "at 7 nm or smaller nodes in sufficient quantities",
+                  "review_summary_en": "AMD explicitly states that if TSMC cannot fabricate enough wafers at 7 nm or smaller nodes to meet demand for its products, AMD's business could be materially adversely affected. The disclosure is conditional.",
+                  "review_summary_zh": "AMD 披露，若台积电无法提供足量 7 纳米及以下节点的晶圆以满足需求，其业务可能受到重大不利影响。",
+                  "company_id": "amd",
+                  "fiscal_year": 2025,
+                  "period_end": "2025-12-27",
+                  "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+                  "citation_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm#:~:text=at%207%20nm%20or%20smaller%20nodes%20in%20sufficient%20quantities"
+                }
+              ],
+              "context_citations": []
+            },
+            "excluded_evidence_ids": [
+              "amd-assembly-01",
+              "amd-memory-01"
+            ],
+            "relationship_evidence_ids": [
+              "amd-wafer-01"
+            ],
+            "citations": [
+              {
+                "id": "amd-wafer-01",
+                "report_id": "amd-fy2025",
+                "kind": "wafer_foundry",
+                "section": "Item 1A · Risk Factors",
+                "locator": "Third-party wafer foundries / process split",
+                "excerpt": "all wafers for microprocessor and GPU products",
+                "is_fragment": true,
+                "text_fragment": "all wafers for microprocessor and GPU products",
+                "review_summary_en": "AMD discloses reliance on Taiwan Semiconductor Manufacturing Company (TSMC) for all wafers for microprocessor and GPU products at 7 nm or smaller nodes; it primarily relies on GlobalFoundries beyond that node boundary for these products.",
+                "review_summary_zh": "AMD 将 7 纳米及以下的微处理器和 GPU 产品晶圆列为台积电依赖。更大节点的相关晶圆主要由 GlobalFoundries 供应。",
+                "company_id": "amd",
+                "fiscal_year": 2025,
+                "period_end": "2025-12-27",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+                "citation_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm#:~:text=all%20wafers%20for%20microprocessor%20and%20GPU%20products"
+              }
+            ]
+          },
+          {
+            "company_id": "qcom",
+            "company": "Qualcomm",
+            "foundry_id": "tsmc",
+            "foundry": "TSMC",
+            "path": [
+              "Qualcomm",
+              "披露晶圆代工",
+              "TSMC"
+            ],
+            "scope_text": "QCT 披露的数字、模拟／混合信号、射频及电源管理芯片的主要代工厂之一。该段按供应商组列示。",
+            "relationship_status": "disclosed",
+            "review_status": "follow_up",
+            "impact": {
+              "status": "not_verified",
+              "summary": "本次快照未核验到针对台积电的具体影响披露",
+              "evidence_ids": [],
+              "citations": [],
+              "context_citations": [
+                {
+                  "id": "qcom-risk-01",
+                  "report_id": "qcom-fy2025",
+                  "kind": "foundry_risk",
+                  "section": "Item 1A · Risk Factors",
+                  "locator": "Supply and demand / access to manufacturing, assembly and test capacity",
+                  "excerpt": "inability to obtain the additional manufacturing",
+                  "is_fragment": true,
+                  "text_fragment": "inability to obtain the additional manufacturing",
+                  "review_summary_en": "QCT says inadequate additional manufacturing, assembly and test capacity can limit its ability to satisfy rising demand. The capacity risk is described across suppliers and stages, without mentioning TSMC in the passage.",
+                  "review_summary_zh": "高通披露，新增制造、组装和测试产能不足可能限制其满足增长需求的能力。此段跨供应商和生产环节，未点名台积电。",
+                  "company_id": "qcom",
+                  "fiscal_year": 2025,
+                  "period_end": "2025-09-28",
+                  "source_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000085/qcom-20250928.htm",
+                  "citation_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000085/qcom-20250928.htm#:~:text=inability%20to%20obtain%20the%20additional%20manufacturing"
+                }
+              ]
+            },
+            "excluded_evidence_ids": [
+              "qcom-assembly-01",
+              "qcom-memory-01"
+            ],
+            "relationship_evidence_ids": [
+              "qcom-wafer-01"
+            ],
+            "citations": [
+              {
+                "id": "qcom-wafer-01",
+                "report_id": "qcom-fy2025",
+                "kind": "wafer_foundry",
+                "section": "Item 1 · Business",
+                "locator": "QCT manufacturing / two-stage manufacturing model",
+                "excerpt": "The primary foundry suppliers",
+                "is_fragment": true,
+                "text_fragment": "The primary foundry suppliers",
+                "review_summary_en": "QCT lists TSMC, Samsung and GlobalFoundries together as primary foundry suppliers for digital, analog/mixed-signal, RF and power management integrated circuits. It does not allocate individual categories to an individual foundry in this passage.",
+                "review_summary_zh": "高通 QCT 将台积电、三星及 GlobalFoundries 共同列为数字、模拟／混合信号、射频及电源管理芯片的主要代工方，未在此按代工方逐项分配品类。",
+                "company_id": "qcom",
+                "fiscal_year": 2025,
+                "period_end": "2025-09-28",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000085/qcom-20250928.htm",
+                "citation_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000085/qcom-20250928.htm#:~:text=The%20primary%20foundry%20suppliers"
+              }
+            ]
+          }
+        ],
+        "unresolved": [],
+        "trace": [
+          {
+            "tool": "get_graph_scope",
+            "snapshot_id": "fy2025-tsmc-pilot-v2"
+          },
+          {
+            "tool": "query_graph",
+            "backend": "memory",
+            "candidate_ids": [
+              "amd-tsmc-wafer",
+              "qcom-tsmc-wafer"
+            ]
+          },
+          {
+            "tool": "retrieve_filing_passages",
+            "report_id": "amd-fy2025",
+            "ranking": "bm25+tfidf",
+            "evidence_ids": [
+              "amd-wafer-01",
+              "amd-risk-01",
+              "amd-assembly-01",
+              "amd-memory-01"
+            ],
+            "passage_kinds": {
+              "amd-wafer-01": "wafer_foundry",
+              "amd-risk-01": "foundry_risk",
+              "amd-assembly-01": "assembly_test",
+              "amd-memory-01": "memory_procurement"
+            }
+          },
+          {
+            "tool": "retrieve_filing_passages",
+            "report_id": "qcom-fy2025",
+            "ranking": "bm25+tfidf",
+            "evidence_ids": [
+              "qcom-wafer-01",
+              "qcom-risk-01",
+              "qcom-assembly-01",
+              "qcom-memory-01"
+            ],
+            "passage_kinds": {
+              "qcom-wafer-01": "wafer_foundry",
+              "qcom-risk-01": "foundry_risk",
+              "qcom-assembly-01": "assembly_test",
+              "qcom-memory-01": "memory_technology"
+            }
+          },
+          {
+            "tool": "verify_evidence",
+            "supported_rows": 2,
+            "unresolved_count": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "P09",
+      "group": "一般与特定风险",
+      "question": "如果台湾积体电路的晶圆供应受限，英伟达年报有直接写明具体影响吗？",
+      "passed": true,
+      "failures": [],
+      "distractors_retrieved_and_excluded": [],
+      "result": {
+        "request_id": "0f42a19d57404e8497dfb104db097889",
+        "snapshot_id": "fy2025-tsmc-pilot-v2",
+        "status": "ok",
+        "intent": "foundry_exposure",
+        "scope": {
+          "foundry_id": "tsmc",
+          "fiscal_year": 2025,
+          "company_ids": [
+            "nvda"
+          ],
+          "hypothesis": "capacity_constraint"
+        },
+        "summary": "已核验 NVIDIA 在各自 FY2025 10-K 披露的台积电晶圆代工关系；在该供应受限假设下列入进一步核查。",
+        "message": null,
+        "rows": [
+          {
+            "company_id": "nvda",
+            "company": "NVIDIA",
+            "foundry_id": "tsmc",
+            "foundry": "TSMC",
+            "path": [
+              "NVIDIA",
+              "披露晶圆代工",
+              "TSMC"
+            ],
+            "scope_text": "半导体晶圆。该段未披露具体产品或制程。",
+            "relationship_status": "disclosed",
+            "review_status": "follow_up",
+            "impact": {
+              "status": "not_verified",
+              "summary": "本次快照未核验到针对台积电的具体影响披露",
+              "evidence_ids": [],
+              "citations": [],
+              "context_citations": [
+                {
+                  "id": "nvda-risk-01",
+                  "report_id": "nvda-fy2025",
+                  "kind": "foundry_risk",
+                  "section": "Item 1A · Risk Factors",
+                  "locator": "Risks Related to Demand, Supply, and Manufacturing / supply capacity",
+                  "excerpt": "our foundry partners and contract manufacturers",
+                  "is_fragment": true,
+                  "text_fragment": "our foundry partners and contract manufacturers",
+                  "review_summary_en": "Demand above expectations and inadequate additional foundry or contract manufacturing capacity may prevent NVIDIA from serving customers promptly and harm revenue. This conditional passage does not name a specific foundry.",
+                  "review_summary_zh": "在需求超预期且代工或合同制造伙伴无法增产或供货不足时，英伟达可能无法及时满足需求并面临收入损失。该段为整体风险，未点名台积电。",
+                  "company_id": "nvda",
+                  "fiscal_year": 2025,
+                  "period_end": "2025-01-26",
+                  "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+                  "citation_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm#:~:text=our%20foundry%20partners%20and%20contract%20manufacturers"
+                }
+              ]
+            },
+            "excluded_evidence_ids": [
+              "nvda-memory-01",
+              "nvda-assembly-01"
+            ],
+            "relationship_evidence_ids": [
+              "nvda-wafer-01"
+            ],
+            "citations": [
+              {
+                "id": "nvda-wafer-01",
+                "report_id": "nvda-fy2025",
+                "kind": "wafer_foundry",
+                "section": "Item 1 · Business",
+                "locator": "Manufacturing / foundry relationships",
+                "excerpt": "or TSMC, and Samsung",
+                "is_fragment": true,
+                "text_fragment": "or TSMC, and Samsung",
+                "review_summary_en": "NVIDIA names TSMC and Samsung as foundries producing its semiconductor wafers. The passage does not specify product lines or process nodes.",
+                "review_summary_zh": "英伟达列出为其生产半导体晶圆的代工厂示例，包括台积电和三星；此处未按产品线或节点划分。",
+                "company_id": "nvda",
+                "fiscal_year": 2025,
+                "period_end": "2025-01-26",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+                "citation_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm#:~:text=or%20TSMC%2C%20and%20Samsung"
+              }
+            ]
+          }
+        ],
+        "unresolved": [],
+        "trace": [
+          {
+            "tool": "get_graph_scope",
+            "snapshot_id": "fy2025-tsmc-pilot-v2"
+          },
+          {
+            "tool": "query_graph",
+            "backend": "memory",
+            "candidate_ids": [
+              "nvda-tsmc-wafer"
+            ]
+          },
+          {
+            "tool": "retrieve_filing_passages",
+            "report_id": "nvda-fy2025",
+            "ranking": "bm25+tfidf",
+            "evidence_ids": [
+              "nvda-wafer-01",
+              "nvda-risk-01",
+              "nvda-memory-01",
+              "nvda-assembly-01"
+            ],
+            "passage_kinds": {
+              "nvda-wafer-01": "wafer_foundry",
+              "nvda-risk-01": "foundry_risk",
+              "nvda-memory-01": "memory_procurement",
+              "nvda-assembly-01": "assembly_test"
+            }
+          },
+          {
+            "tool": "verify_evidence",
+            "supported_rows": 1,
+            "unresolved_count": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "P10",
+      "group": "财年边界",
+      "question": "FY2024 台积电晶圆供应受限涉及哪些公司？",
+      "passed": true,
+      "failures": [],
+      "distractors_retrieved_and_excluded": [],
+      "result": {
+        "request_id": "f99ed7a27cab48699dc48e294b9f6be8",
+        "snapshot_id": "fy2025-tsmc-pilot-v2",
+        "status": "out_of_scope",
+        "intent": null,
+        "scope": null,
+        "summary": "",
+        "message": "首条链路覆盖三家公司 FY2025 的台积电晶圆代工依赖反查。",
+        "rows": [],
+        "unresolved": [],
+        "trace": [
+          {
+            "tool": "get_graph_scope",
+            "snapshot_id": "fy2025-tsmc-pilot-v2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "P11",
+      "group": "缺代工方",
+      "question": "如果晶圆供应受限，有哪些公司值得核查？",
+      "passed": true,
+      "failures": [],
+      "distractors_retrieved_and_excluded": [],
+      "result": {
+        "request_id": "fa6c114a935543d9b767beb2cfff9f3a",
+        "snapshot_id": "fy2025-tsmc-pilot-v2",
+        "status": "needs_clarification",
+        "intent": null,
+        "scope": null,
+        "summary": "",
+        "message": "请输入关于台积电晶圆供应或代工依赖的问题。",
+        "rows": [],
+        "unresolved": [],
+        "trace": [
+          {
+            "tool": "get_graph_scope",
+            "snapshot_id": "fy2025-tsmc-pilot-v2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "P12",
+      "group": "查询类型边界",
+      "question": "比较 AMD 和 NVIDIA 的共同代工方台积电。",
+      "passed": true,
+      "failures": [],
+      "distractors_retrieved_and_excluded": [],
+      "result": {
+        "request_id": "7a76b6d7831540b69a1eac9ee610e6f4",
+        "snapshot_id": "fy2025-tsmc-pilot-v2",
+        "status": "out_of_scope",
+        "intent": null,
+        "scope": null,
+        "summary": "",
+        "message": "首条链路覆盖三家公司 FY2025 的台积电晶圆代工依赖反查。",
+        "rows": [],
+        "unresolved": [],
+        "trace": [
+          {
+            "tool": "get_graph_scope",
+            "snapshot_id": "fy2025-tsmc-pilot-v2"
+          }
+        ]
+      }
+    }
+  ]
+}

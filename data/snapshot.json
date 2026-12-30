@@ -1,0 +1,263 @@
+{
+  "snapshot_id": "fy2025-tsmc-pilot-v2",
+  "coverage_note": "NVIDIA、AMD、高通各自 FY2025 10-K 的 12 条审核证据。包含晶圆代工、条件性风险、封测及存储相关披露。短引文用于定位，摘要用于检索。",
+  "companies": [
+    {
+      "id": "nvda",
+      "name": "NVIDIA",
+      "aliases": [
+        "NVDA",
+        "英伟达"
+      ]
+    },
+    {
+      "id": "amd",
+      "name": "AMD",
+      "aliases": [
+        "超威半导体"
+      ]
+    },
+    {
+      "id": "qcom",
+      "name": "Qualcomm",
+      "aliases": [
+        "QCOM",
+        "高通"
+      ]
+    }
+  ],
+  "foundries": [
+    {
+      "id": "tsmc",
+      "name": "TSMC",
+      "aliases": [
+        "台积电",
+        "台湾积体电路",
+        "Taiwan Semiconductor Manufacturing Company"
+      ]
+    }
+  ],
+  "reports": [
+    {
+      "id": "nvda-fy2025",
+      "company_id": "nvda",
+      "fiscal_year": 2025,
+      "period_end": "2025-01-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+    },
+    {
+      "id": "amd-fy2025",
+      "company_id": "amd",
+      "fiscal_year": 2025,
+      "period_end": "2025-12-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+    },
+    {
+      "id": "qcom-fy2025",
+      "company_id": "qcom",
+      "fiscal_year": 2025,
+      "period_end": "2025-09-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000085/qcom-20250928.htm"
+    }
+  ],
+  "passages": [
+    {
+      "id": "nvda-wafer-01",
+      "report_id": "nvda-fy2025",
+      "kind": "wafer_foundry",
+      "section": "Item 1 · Business",
+      "locator": "Manufacturing / foundry relationships",
+      "excerpt": "or TSMC, and Samsung",
+      "is_fragment": true,
+      "text_fragment": "or TSMC, and Samsung",
+      "review_summary_en": "NVIDIA names TSMC and Samsung as foundries producing its semiconductor wafers. The passage does not specify product lines or process nodes.",
+      "review_summary_zh": "英伟达列出为其生产半导体晶圆的代工厂示例，包括台积电和三星；此处未按产品线或节点划分。"
+    },
+    {
+      "id": "nvda-risk-01",
+      "report_id": "nvda-fy2025",
+      "kind": "foundry_risk",
+      "section": "Item 1A · Risk Factors",
+      "locator": "Risks Related to Demand, Supply, and Manufacturing / supply capacity",
+      "excerpt": "our foundry partners and contract manufacturers",
+      "is_fragment": true,
+      "text_fragment": "our foundry partners and contract manufacturers",
+      "review_summary_en": "Demand above expectations and inadequate additional foundry or contract manufacturing capacity may prevent NVIDIA from serving customers promptly and harm revenue. This conditional passage does not name a specific foundry.",
+      "review_summary_zh": "在需求超预期且代工或合同制造伙伴无法增产或供货不足时，英伟达可能无法及时满足需求并面临收入损失。该段为整体风险，未点名台积电。"
+    },
+    {
+      "id": "nvda-assembly-01",
+      "report_id": "nvda-fy2025",
+      "kind": "assembly_test",
+      "section": "Item 1 · Business",
+      "locator": "Manufacturing / final product assembly, testing and packaging",
+      "excerpt": "utilize CoWoS technology",
+      "is_fragment": true,
+      "text_fragment": "utilize CoWoS technology",
+      "review_summary_en": "NVIDIA describes CoWoS packaging and names Hon Hai, Wistron and Fabrinet as examples of subcontractors performing assembly, testing and packaging of final products.",
+      "review_summary_zh": "英伟达披露采用 CoWoS 封装，并列举鸿海、纬创、Fabrinet 等承担成品组装、测试和封装的外包厂商。"
+    },
+    {
+      "id": "nvda-memory-01",
+      "report_id": "nvda-fy2025",
+      "kind": "memory_procurement",
+      "section": "Item 1 · Business",
+      "locator": "Manufacturing / memory sourcing",
+      "excerpt": "We purchase memory from SK Hynix",
+      "is_fragment": true,
+      "text_fragment": "We purchase memory from SK Hynix",
+      "review_summary_en": "NVIDIA procures memory from SK Hynix, Micron and Samsung. The named purchase is for memory components, distinct from the wafer foundry relationship in the adjacent disclosure.",
+      "review_summary_zh": "英伟达列明 SK 海力士、美光、三星为存储器采购来源。三星在同段还出现在晶圆代工描述中，两种角色需分别核对。"
+    },
+    {
+      "id": "amd-wafer-01",
+      "report_id": "amd-fy2025",
+      "kind": "wafer_foundry",
+      "section": "Item 1A · Risk Factors",
+      "locator": "Third-party wafer foundries / process split",
+      "excerpt": "all wafers for microprocessor and GPU products",
+      "is_fragment": true,
+      "text_fragment": "all wafers for microprocessor and GPU products",
+      "review_summary_en": "AMD discloses reliance on Taiwan Semiconductor Manufacturing Company (TSMC) for all wafers for microprocessor and GPU products at 7 nm or smaller nodes; it primarily relies on GlobalFoundries beyond that node boundary for these products.",
+      "review_summary_zh": "AMD 将 7 纳米及以下的微处理器和 GPU 产品晶圆列为台积电依赖。更大节点的相关晶圆主要由 GlobalFoundries 供应。"
+    },
+    {
+      "id": "amd-risk-01",
+      "report_id": "amd-fy2025",
+      "kind": "foundry_risk",
+      "section": "Item 1A · Risk Factors",
+      "locator": "Manufacturing yields / TSMC capacity at 7 nm or smaller",
+      "excerpt": "at 7 nm or smaller nodes in sufficient quantities",
+      "is_fragment": true,
+      "text_fragment": "at 7 nm or smaller nodes in sufficient quantities",
+      "review_summary_en": "AMD explicitly states that if TSMC cannot fabricate enough wafers at 7 nm or smaller nodes to meet demand for its products, AMD's business could be materially adversely affected. The disclosure is conditional.",
+      "review_summary_zh": "AMD 披露，若台积电无法提供足量 7 纳米及以下节点的晶圆以满足需求，其业务可能受到重大不利影响。"
+    },
+    {
+      "id": "amd-assembly-01",
+      "report_id": "amd-fy2025",
+      "kind": "assembly_test",
+      "section": "Item 1A · Risk Factors",
+      "locator": "Third-party manufacturing / ATMP arrangements",
+      "excerpt": "the ATMP JVs",
+      "is_fragment": true,
+      "text_fragment": "the ATMP JVs",
+      "review_summary_en": "Most assembly, test, mark and pack (ATMP) services for AMD come from two joint ventures with Tongfu affiliates. Supply disruptions at those ventures are discussed as a separate backend manufacturing risk.",
+      "review_summary_zh": "AMD 披露其多数封装测试等 ATMP 服务来自与通富微电关联方的两家合资企业，同时披露相应后端供应风险。"
+    },
+    {
+      "id": "amd-memory-01",
+      "report_id": "amd-fy2025",
+      "kind": "memory_procurement",
+      "section": "Item 1A · Risk Factors",
+      "locator": "Essential equipment, materials, substrates and processes",
+      "excerpt": "such as memory, printed circuit boards",
+      "is_fragment": true,
+      "text_fragment": "such as memory, printed circuit boards",
+      "review_summary_en": "AMD describes limited sources for some non-proprietary inputs including memory and printed circuit boards. This passage does not name a memory vendor or attribute the component risk to TSMC.",
+      "review_summary_zh": "AMD 将存储器、电路板等作为部分供应来源有限的通用投入品举例。此段未点名存储器供应商，亦未把该风险归于台积电。"
+    },
+    {
+      "id": "qcom-wafer-01",
+      "report_id": "qcom-fy2025",
+      "kind": "wafer_foundry",
+      "section": "Item 1 · Business",
+      "locator": "QCT manufacturing / two-stage manufacturing model",
+      "excerpt": "The primary foundry suppliers",
+      "is_fragment": true,
+      "text_fragment": "The primary foundry suppliers",
+      "review_summary_en": "QCT lists TSMC, Samsung and GlobalFoundries together as primary foundry suppliers for digital, analog/mixed-signal, RF and power management integrated circuits. It does not allocate individual categories to an individual foundry in this passage.",
+      "review_summary_zh": "高通 QCT 将台积电、三星及 GlobalFoundries 共同列为数字、模拟／混合信号、射频及电源管理芯片的主要代工方，未在此按代工方逐项分配品类。"
+    },
+    {
+      "id": "qcom-risk-01",
+      "report_id": "qcom-fy2025",
+      "kind": "foundry_risk",
+      "section": "Item 1A · Risk Factors",
+      "locator": "Supply and demand / access to manufacturing, assembly and test capacity",
+      "excerpt": "inability to obtain the additional manufacturing",
+      "is_fragment": true,
+      "text_fragment": "inability to obtain the additional manufacturing",
+      "review_summary_en": "QCT says inadequate additional manufacturing, assembly and test capacity can limit its ability to satisfy rising demand. The capacity risk is described across suppliers and stages, without mentioning TSMC in the passage.",
+      "review_summary_zh": "高通披露，新增制造、组装和测试产能不足可能限制其满足增长需求的能力。此段跨供应商和生产环节，未点名台积电。"
+    },
+    {
+      "id": "qcom-assembly-01",
+      "report_id": "qcom-fy2025",
+      "kind": "assembly_test",
+      "section": "Item 1 · Business",
+      "locator": "QCT manufacturing / assembly and test vendors",
+      "excerpt": "Our primary semiconductor assembly and test suppliers",
+      "is_fragment": true,
+      "text_fragment": "Our primary semiconductor assembly and test suppliers",
+      "review_summary_en": "QCT names ASE, Amkor Technology, Siliconware Precision Industries and STATSChipPAC as principal assembly and test suppliers, separately from wafer foundries.",
+      "review_summary_zh": "高通 QCT 列出日月光、安靠、矽品和星科金朋作为主要组装测试供应商，该段落提供的是封测角色证据。"
+    },
+    {
+      "id": "qcom-memory-01",
+      "report_id": "qcom-fy2025",
+      "kind": "memory_technology",
+      "section": "Item 1 · Business",
+      "locator": "QCT product functions / memory and controllers",
+      "excerpt": "non-volatile (eMMC & UFS)",
+      "is_fragment": true,
+      "text_fragment": "non-volatile (eMMC & UFS)",
+      "review_summary_en": "QCT specifies support for volatile LPDDR and non-volatile eMMC and UFS memory and controllers among product capabilities. The passage identifies technology support rather than a purchase or named memory supplier.",
+      "review_summary_zh": "高通披露 LPDDR、eMMC、UFS 等存储及控制器技术是产品功能。该段没有给出存储采购关系或采购方名单。"
+    }
+  ],
+  "claims": [
+    {
+      "id": "nvda-tsmc-wafer",
+      "company_id": "nvda",
+      "foundry_id": "tsmc",
+      "report_id": "nvda-fy2025",
+      "role": "wafer_foundry",
+      "scope": "半导体晶圆。该段未披露具体产品或制程。",
+      "evidence_ids": [
+        "nvda-wafer-01"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "amd-tsmc-wafer",
+      "company_id": "amd",
+      "foundry_id": "tsmc",
+      "report_id": "amd-fy2025",
+      "role": "wafer_foundry",
+      "scope": "7 纳米及以下的微处理器及 GPU 产品晶圆。",
+      "evidence_ids": [
+        "amd-wafer-01"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "qcom-tsmc-wafer",
+      "company_id": "qcom",
+      "foundry_id": "tsmc",
+      "report_id": "qcom-fy2025",
+      "role": "wafer_foundry",
+      "scope": "QCT 披露的数字、模拟／混合信号、射频及电源管理芯片的主要代工厂之一。该段按供应商组列示。",
+      "evidence_ids": [
+        "qcom-wafer-01"
+      ],
+      "review_status": "approved"
+    }
+  ],
+  "risk_disclosures": [
+    {
+      "id": "amd-tsmc-capacity",
+      "claim_id": "amd-tsmc-wafer",
+      "company_id": "amd",
+      "foundry_id": "tsmc",
+      "report_id": "amd-fy2025",
+      "kind": "capacity_constraint",
+      "review_status": "approved",
+      "condition": "台积电无法提供足量的 7 纳米及以下节点晶圆以满足 AMD 产品需求",
+      "impact": "AMD 业务可能受到重大不利影响",
+      "evidence_ids": [
+        "amd-risk-01"
+      ]
+    }
+  ]
+}

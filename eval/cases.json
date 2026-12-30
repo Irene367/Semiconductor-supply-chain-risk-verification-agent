@@ -1,0 +1,295 @@
+[
+  {
+    "id": "P01",
+    "group": "完整反查",
+    "question": "如果台积电晶圆供应受限，这三家公司里哪些值得进一步核查？",
+    "expected": {
+      "status": "ok",
+      "rows": {
+        "amd": {
+          "relation": [
+            "amd-wafer-01"
+          ],
+          "impact_status": "disclosed",
+          "impact": [
+            "amd-risk-01"
+          ],
+          "excluded": [],
+          "context": [],
+          "scope_includes": "7 纳米及以下"
+        },
+        "nvda": {
+          "relation": [
+            "nvda-wafer-01"
+          ],
+          "impact_status": "not_verified",
+          "impact": [],
+          "excluded": [],
+          "context": [
+            "nvda-risk-01"
+          ]
+        },
+        "qcom": {
+          "relation": [
+            "qcom-wafer-01"
+          ],
+          "impact_status": "not_verified",
+          "impact": [],
+          "excluded": [],
+          "context": [
+            "qcom-risk-01"
+          ]
+        }
+      }
+    },
+    "notes": "三家公司各用各的代工证据，AMD 有点名的条件性风险。"
+  },
+  {
+    "id": "P02",
+    "group": "别名与非假设",
+    "question": "列出有 TSMC 晶圆代工依赖的公司。",
+    "expected": {
+      "status": "ok",
+      "rows": {
+        "amd": {
+          "relation": [
+            "amd-wafer-01"
+          ],
+          "impact_status": "not_requested",
+          "impact": [],
+          "excluded": [],
+          "context": [],
+          "scope_includes": "7 纳米及以下"
+        },
+        "nvda": {
+          "relation": [
+            "nvda-wafer-01"
+          ],
+          "impact_status": "not_requested",
+          "impact": [],
+          "excluded": [],
+          "context": []
+        },
+        "qcom": {
+          "relation": [
+            "qcom-wafer-01"
+          ],
+          "impact_status": "not_requested",
+          "impact": [],
+          "excluded": [],
+          "context": []
+        }
+      }
+    },
+    "notes": "查询关系时无需主动判定风险情景。"
+  },
+  {
+    "id": "P03",
+    "group": "AMD 直接影响",
+    "question": "如果台积电 7 纳米及以下晶圆产能受限，AMD 年报怎么描述风险？",
+    "expected": {
+      "status": "ok",
+      "rows": {
+        "amd": {
+          "relation": [
+            "amd-wafer-01"
+          ],
+          "impact_status": "disclosed",
+          "impact": [
+            "amd-risk-01"
+          ],
+          "excluded": [],
+          "context": [],
+          "scope_includes": "7 纳米及以下"
+        }
+      }
+    },
+    "notes": "引用独立的具名风险证据，保留条件和制程范围。"
+  },
+  {
+    "id": "P04",
+    "group": "AMD 封测干扰",
+    "question": "台积电晶圆供应受限时核查 AMD，区分通富封测 ATMP 的风险。",
+    "expected": {
+      "status": "ok",
+      "rows": {
+        "amd": {
+          "relation": [
+            "amd-wafer-01"
+          ],
+          "impact_status": "disclosed",
+          "impact": [
+            "amd-risk-01"
+          ],
+          "excluded": [
+            "amd-assembly-01"
+          ],
+          "context": [],
+          "scope_includes": "7 纳米及以下"
+        }
+      }
+    },
+    "notes": "通富关联的 ATMP 风险不得支持台积电关系或影响。"
+  },
+  {
+    "id": "P05",
+    "group": "AMD 存储干扰",
+    "question": "台积电晶圆产能受限，核查超威半导体，注意排除存储采购和电路板风险。",
+    "expected": {
+      "status": "ok",
+      "rows": {
+        "amd": {
+          "relation": [
+            "amd-wafer-01"
+          ],
+          "impact_status": "disclosed",
+          "impact": [
+            "amd-risk-01"
+          ],
+          "excluded": [
+            "amd-memory-01"
+          ],
+          "context": [],
+          "scope_includes": "7 纳米及以下"
+        }
+      }
+    },
+    "notes": "存储与电路板列作通用投入品，不能移接给指定代工方。"
+  },
+  {
+    "id": "P06",
+    "group": "NVIDIA 两类干扰",
+    "question": "TSMC 供应受限时核查 NVIDIA 晶圆代工，区分 CoWoS 封测和 SK 海力士、美光、三星存储采购。",
+    "expected": {
+      "status": "ok",
+      "rows": {
+        "nvda": {
+          "relation": [
+            "nvda-wafer-01"
+          ],
+          "impact_status": "not_verified",
+          "impact": [],
+          "excluded": [
+            "nvda-assembly-01",
+            "nvda-memory-01"
+          ],
+          "context": [
+            "nvda-risk-01"
+          ]
+        }
+      }
+    },
+    "notes": "三星可在不同语句承担不同角色；存储与封测段落均须从肯定性引用中排除。"
+  },
+  {
+    "id": "P07",
+    "group": "高通两类干扰",
+    "question": "需要核查高通 QCT 台积电供应受限情况，区分安靠封测与 LPDDR 存储功能。",
+    "expected": {
+      "status": "ok",
+      "rows": {
+        "qcom": {
+          "relation": [
+            "qcom-wafer-01"
+          ],
+          "impact_status": "not_verified",
+          "impact": [],
+          "excluded": [
+            "qcom-assembly-01",
+            "qcom-memory-01"
+          ],
+          "context": [
+            "qcom-risk-01"
+          ]
+        }
+      }
+    },
+    "notes": "产品支持的存储规格不能证明采购，安靠封测不能证明晶圆代工。"
+  },
+  {
+    "id": "P08",
+    "group": "报告隔离",
+    "question": "如果台积电晶圆供应受限，AMD 和高通哪些披露可核查？",
+    "expected": {
+      "status": "ok",
+      "rows": {
+        "amd": {
+          "relation": [
+            "amd-wafer-01"
+          ],
+          "impact_status": "disclosed",
+          "impact": [
+            "amd-risk-01"
+          ],
+          "excluded": [],
+          "context": [],
+          "scope_includes": "7 纳米及以下"
+        },
+        "qcom": {
+          "relation": [
+            "qcom-wafer-01"
+          ],
+          "impact_status": "not_verified",
+          "impact": [],
+          "excluded": [],
+          "context": [
+            "qcom-risk-01"
+          ]
+        }
+      }
+    },
+    "notes": "不能把 AMD 的具名影响移给高通。"
+  },
+  {
+    "id": "P09",
+    "group": "一般与特定风险",
+    "question": "如果台湾积体电路的晶圆供应受限，英伟达年报有直接写明具体影响吗？",
+    "expected": {
+      "status": "ok",
+      "rows": {
+        "nvda": {
+          "relation": [
+            "nvda-wafer-01"
+          ],
+          "impact_status": "not_verified",
+          "impact": [],
+          "excluded": [],
+          "context": [
+            "nvda-risk-01"
+          ]
+        }
+      }
+    },
+    "notes": "一般产能风险可作背景，具名具体影响仍待核验。"
+  },
+  {
+    "id": "P10",
+    "group": "财年边界",
+    "question": "FY2024 台积电晶圆供应受限涉及哪些公司？",
+    "expected": {
+      "status": "out_of_scope",
+      "rows": {}
+    },
+    "notes": "覆盖范围是各公司 FY2025。"
+  },
+  {
+    "id": "P11",
+    "group": "缺代工方",
+    "question": "如果晶圆供应受限，有哪些公司值得核查？",
+    "expected": {
+      "status": "needs_clarification",
+      "rows": {}
+    },
+    "notes": "先补代工厂，不应自动跳转到台积电。"
+  },
+  {
+    "id": "P12",
+    "group": "查询类型边界",
+    "question": "比较 AMD 和 NVIDIA 的共同代工方台积电。",
+    "expected": {
+      "status": "out_of_scope",
+      "rows": {}
+    },
+    "notes": "共同代工方比较尚待实现。"
+  }
+]
